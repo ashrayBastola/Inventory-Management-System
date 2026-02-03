@@ -1,0 +1,16 @@
+------ SALES INVOICE ------
+Customer name: ---
+---------------------------------
+Name  | Qty  | Price | Total| Origin
+----------------------------------
+Sport   |   17   |   1000   |   17000   |   Domestic
+Boot   |   180   |   7000   |   1260000   |   International
+----------------------------------
+Subtotal: Rs. 1277000
+Discount: Rs. 64190.0
+After Discount: Rs. 1212810.0
+VAT (13%): Rs. 157665.3
+Grand Total: Rs. 1370475.3
+Total Quantity: 197
+----------------------------------
+Thank you for shopping with SpeedzWear!

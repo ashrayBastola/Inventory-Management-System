@@ -1,0 +1,13 @@
+------ PURCHASE INVOICE ------
+Vendor name: name
+============================================================
+Name  | Qty  | Price | Total| Origin
+------------------
+Sport   |   100   |   1000   |   100000   |   Domestic
+--------------------------
+Total amount: Rs. 100000
+VAT (13%): Rs. 13000.0
+Grand Total: Rs. 113000.0
+Total Quantity: 100
+------------------------
+Thank you for your business!
